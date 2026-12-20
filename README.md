@@ -138,6 +138,6 @@ When evaluating retrieval, use the question as the retrieval input and reserve r
 
 ## Citation and Licensing
 
-If you use PURE-MMQA in your research, please acknowledge the benchmark and cite its accompanying research paper once the official bibliographic information is available.
+If you use PURE-MMQA in your research, .... - to be updated- 
 
-The dataset is derived from the PURE requirements dataset. Refer to the original source documents and their applicable usage terms. A separate license for this repository has not been specified in the files currently provided.
+The dataset is derived from the PURE requirements dataset. Refer to the original source documents and their applicable usage terms.
