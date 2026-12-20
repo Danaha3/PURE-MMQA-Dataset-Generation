@@ -50,8 +50,6 @@ Questions are organized into four RE task categories.
 | `Question` | Natural-language question. |
 | `modality` | Generation modality: `text_only` or `multimodal`. |
 | `Voted_difficulty` | Voted difficulty label: Easy, Medium, or Hard. |
-| `voted_difficulty_score` | Recorded numerical difficulty score from the evaluation workflow. |
-| `evidence_type` | Whether the evidence is labeled Explicit or Implicit. |
 | `images_used` | List of image paths provided during multimodal generation, where applicable. |
 | `context` | Source context supplied for question and answer generation, where available. |
 | `direct_answer` | Initial direct answer produced by the generator. |
