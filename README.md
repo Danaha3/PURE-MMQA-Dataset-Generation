@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/36821268/README.1.md)
 # PURE-MMQA: Multimodal Question Answering for Requirements Engineering
 
 PURE-MMQA is a multimodal question-answering benchmark for Software Requirements Specifications (SRS). It is designed to support research on Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and multimodal document understanding in Requirements Engineering (RE).
